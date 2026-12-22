@@ -54,7 +54,9 @@ export const PublicDetails: React.FC = () => {
                     </h3>
                     <ul>
                         <li>Espèces</li>
-                        <li>Chèque</li>
+                        <li>Virement instantané</li>
+                        <li>PayPal</li>
+                        <li>Wero</li>
                     </ul>
                 </div>
                 <div className="legal-section">

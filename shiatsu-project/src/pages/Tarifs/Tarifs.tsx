@@ -43,14 +43,13 @@ export const Tarifs: React.FC = () => {
                 <div className="tarif-cards fade-in delay-2">
                     <div className="tarif-card">
                         <h3>Shiatsu</h3>
-                        <p>Adultes (à partir de 16 ans) : <strong>60€</strong></p>
-                        <p>Adolescents (11 à 15 ans) : <strong>40€</strong></p>
-                        <p>Enfants (jusqu'à 10 ans) : <strong>30€</strong></p>
+                        <p>Adultes : <strong>65&nbsp;€</strong></p>
+                        <p>Enfants (jusqu’à 15 ans) : <strong>50&nbsp;€</strong></p>
                     </div>
                     <div className="tarif-card">
                         <h3>Lahochi</h3>
-                        <p>Adultes : <strong>70€</strong></p>
-                        <p>Enfants : <strong>50€</strong></p>
+                        <p>Adultes : <strong>75&nbsp;€</strong></p>
+                        <p>Enfants : <strong>55&nbsp;€</strong></p>
                     </div>
                     <div className="tarif-card">
                         <h3>Formation Lahochi</h3>
@@ -66,8 +65,10 @@ export const Tarifs: React.FC = () => {
                 <section className="paiements fade-in delay-3">
                     <h3>Modes de Paiement Acceptés</h3>
                     <ul>
-                        <li>✒️ Chèques</li>
-                        <li>💶 Espèces</li>
+                        <li>Espèces</li>
+                        <li>Virement instantané</li>
+                        <li>PayPal</li>
+                        <li>Wero</li>
                     </ul>
                 </section>
 
